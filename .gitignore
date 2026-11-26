@@ -1,0 +1,5 @@
+.env
+.makefun-kit/
+node_modules/
+transcripts.tar.gz
+*.bundle
